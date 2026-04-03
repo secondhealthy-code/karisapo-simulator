@@ -608,13 +608,13 @@ export default function KariSapoSimulator() {
             }}>
             Instagram をフォローする
           </a>
-          <div style={{
+         <a href="https://line.me/R/ti/p/@440txxip?ts=02150008&oat_content=url" target="_blank" rel="noopener noreferrer" style={{
             display: "inline-flex", alignItems: "center", gap: 6, padding: "10px 20px",
-            borderRadius: 10, background: "#4ade80", marginTop: 4,
+            borderRadius: 10, background: "#06C755", marginTop: 4, textDecoration: "none",
           }}>
             <span style={{ fontSize: 18 }}>💬</span>
             <span style={{ fontSize: 14, fontWeight: 800, color: "#fff" }}>LINE で無料診断する</span>
-          </div>
+          </a>
         </div>
 
         {/* ── Disclaimer ── */}
